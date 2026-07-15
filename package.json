@@ -1,0 +1,40 @@
+{
+  "name": "ticktape",
+  "version": "0.1.0",
+  "description": "Official JS SDK for TickTape - independent pre-flight verdicts for Polymarket orders and copy-trading (OK/CAUTION/VETO), paid via x402 or prepaid credits. Zero dependencies, no build step.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://ticktape.cc",
+  "repository": {
+    "type": "git",
+    "url": "github.com/USER/ticktape-js (create public repo, then update)"
+  },
+  "keywords": [
+    "polymarket",
+    "prediction-markets",
+    "risk",
+    "preflight",
+    "x402",
+    "mcp",
+    "ai-agents"
+  ]
+}
