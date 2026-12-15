@@ -1,5 +1,7 @@
 # ticktape
 
+> **Discontinued — December 2026.** TickTape has been shut down. Its API and associated services are no longer available.
+
 Official JS SDK for [TickTape](https://ticktape.cc) - independent pre-flight
 for Polymarket. Your agent can trade; TickTape tells it when not to:
 **OK / CAUTION / VETO** verdicts on orders, **COPY / WATCH / VETO** ratings
